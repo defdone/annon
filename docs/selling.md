@@ -81,8 +81,8 @@ stops the share with `protocol_fee_above_max` before anything is saved or signed
 
 For web pages, the browser SDK runs the same sale: `createBrowserSeller` from
 `@defdone/annon/browser` quotes without signing, saves the backup first, and resumes after a closed
-tab. Selling from the browser in the demo shop is pending release. We open it once the acceptance tests
-pass with NEAR, EVM and Solana wallets.
+tab. Selling from the browser in the demo shop is pending release. On mainnet it worked with EVM and
+Solana wallets; we open it once the acceptance tests pass with NEAR wallets too.
 
 ## Self-hosted: `annon sell`
 

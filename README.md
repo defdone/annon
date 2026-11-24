@@ -22,7 +22,7 @@ coordinated on NEAR.</p>
 
 ---
 
-> **Status: alpha on NEAR mainnet.** We ran the main paths on mainnet with our own small funds: buying over NEAR, Base and 1Click, selling from the browser and from the CLI, and stopping a listing. Not every edge case is tested as deeply as we want, and some steps still take more clicks than they should. We know where: the open items are in [ROADMAP.md](ROADMAP.md) and [docs/what-can-go-wrong.md](docs/what-can-go-wrong.md). Use small amounts, keep your backup secret, and tell us what breaks: hello@annon.dev or a GitHub issue.
+> **Status: alpha on NEAR mainnet.** We ran the main paths on mainnet with our own small funds: buying over NEAR, Base and 1Click, selling from the CLI, and stopping a listing. Selling from the demo shop page in the browser worked with EVM and Solana wallets; the page opens to everyone once NEAR wallets pass too. Not every edge case is tested as deeply as we want, and some steps still take more clicks than they should. We know where: the open items are in [ROADMAP.md](ROADMAP.md) and [docs/what-can-go-wrong.md](docs/what-can-go-wrong.md). Use small amounts, keep your backup secret, and tell us what breaks: hello@annon.dev or a GitHub issue.
 
 ## What it is
 

@@ -39,8 +39,9 @@ We plan to sponsor gas for NEAR accounts through NEAR meta-transactions, once wa
 ### Selling from the browser
 
 A page in the demo shop where you pick a file, set the price and the split, and approve with a
-NEAR, EVM or Solana wallet. It is pending release: we open it once the acceptance tests pass with
-all three. Until then you sell from the CLI, the MCP server or the SDK.
+NEAR, EVM or Solana wallet. It is pending release: on mainnet it worked with EVM and Solana wallets,
+and we open it once the acceptance tests pass with NEAR wallets too. Until then you sell from the CLI,
+the MCP server or the SDK.
 
 ### Base payouts for NEAR and Solana sellers
 
