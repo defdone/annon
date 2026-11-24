@@ -22,7 +22,7 @@ coordinated on NEAR.</p>
 
 ---
 
-> **Status: alpha on NEAR mainnet.** We ran the main paths on mainnet with our own small funds: buying over NEAR, Base and 1Click, selling from the browser and from the CLI, and stopping a listing. Not every edge case is tested as deeply as we want, and some steps still take more clicks than they should. We know where: the open items are in [ROADMAP.md](ROADMAP.md) and [docs/what-can-go-wrong.md](docs/what-can-go-wrong.md). Use small amounts, keep your backup secret, and tell us what breaks: hello@annon.dev or a GitHub issue.
+> **Status: alpha on NEAR mainnet.** We ran the main paths on mainnet with our own small funds: buying over NEAR, Base and 1Click, selling from the CLI, and stopping a listing. Selling from the demo shop page in the browser worked with EVM and Solana wallets; the page opens to everyone once NEAR wallets pass too. Not every edge case is tested as deeply as we want, and some steps still take more clicks than they should. We know where: the open items are in [ROADMAP.md](ROADMAP.md) and [docs/what-can-go-wrong.md](docs/what-can-go-wrong.md). Use small amounts, keep your backup secret, and tell us what breaks: hello@annon.dev or a GitHub issue.
 
 ## What it is
 
@@ -327,7 +327,9 @@ cargo test
 
 These run locally and send no transactions. `build.sh` builds the contract's wasm, which the sandbox
 tests use. CI runs the same steps, plus formatting, lint, a dependency audit, the spec-vector check
-and container tests of the relayer and the demo host.
+and container tests of the relayer and the demo host. CI builds the contract with
+`build.sh --release` instead: the same commit gives the same wasm on macOS arm64 and Linux x86-64
+with Docker, in the pinned linux/amd64 NEAR image.
 
 | Path | Contents |
 |---|---|
